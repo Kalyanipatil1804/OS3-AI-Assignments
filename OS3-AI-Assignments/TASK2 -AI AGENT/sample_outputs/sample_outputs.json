@@ -1,0 +1,30 @@
+[
+  {
+    "request": { "query": "What is 456 x 98?" },
+    "response": { "success": true, "tool": "Calculator", "response": "44688", "raw_data": 44688 }
+  },
+  {
+    "request": { "query": "Find 25% of 640" },
+    "response": { "success": true, "tool": "Calculator", "response": "25% of 640 is 160.0", "raw_data": 160.0 }
+  },
+  {
+    "request": { "query": "Weather in Mumbai" },
+    "response": { "success": true, "tool": "Weather", "response": "The weather in Mumbai is Haze with a temperature of 30°C and humidity of 74%.", "raw_data": {"city": "Mumbai", "temperature_c": 30, "humidity_pct": 74, "condition": "Haze"} }
+  },
+  {
+    "request": { "query": "Today's date" },
+    "response": { "success": true, "tool": "DateTime", "response": "Today's date is 17 July 2026", "raw_data": null }
+  },
+  {
+    "request": { "query": "Who is APJ Abdul Kalam?" },
+    "response": { "success": true, "tool": "Wikipedia", "response": "Avul Pakir Jainulabdeen Abdul Kalam was an Indian aerospace scientist and statesman who served as the 11th President of India.", "raw_data": null }
+  },
+  {
+    "request": { "query": "abc++" },
+    "response": { "success": true, "tool": "Calculator", "response": "Invalid mathematical expression.", "raw_data": null }
+  },
+  {
+    "request": { "query": "Weather in Xyzsuchcity" },
+    "response": { "success": true, "tool": "Weather", "response": "Could not find weather data for 'Xyzsuchcity'.", "raw_data": null }
+  }
+]
